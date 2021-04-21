@@ -1,0 +1,4 @@
+uci -q batch << EOF
+set system.@system[0].hostname='unifi-ap-ac-lite'
+commit system
+EOF
