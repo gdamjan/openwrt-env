@@ -20,6 +20,6 @@ set wireless.radio1.channel='7'
 set wireless.default_radio1.device='radio1'
 set wireless.default_radio1.network='lan'
 set wireless.default_radio1.mode='ap'
-set wireless.default_radio1.ssid='Blue Moon'
+set wireless.default_radio1.ssid='Blue 2.4 Moon'
 commit wireless
 EOF
