@@ -3,6 +3,9 @@ set system.@system[0].hostname='unifi-ap-ac-lite'
 commit system
 set network.lan.proto='dhcp'
 commit network
+EOF
+
+uci get wireless.default_radio1.key || uci -q batch << EOF
 set wireless.radio0=wifi-device
 set wireless.radio0.path='pci0000:00/0000:00:00.0'
 set wireless.radio0.htmode='VHT80'
@@ -13,6 +16,10 @@ set wireless.default_radio0.mode='ap'
 set wireless.default_radio0.ssid='Blue Moon'
 set wireless.default_radio0.wds='1'
 set wireless.default_radio0.ieee80211w='1'
+commit wireless
+EOF
+
+uci get wireless.default_radio1.key || uci -q batch << EOF
 set wireless.radio1.path='platform/ahb/18100000.wmac'
 set wireless.radio1.htmode='HT20'
 set wireless.radio1.country='MK'
