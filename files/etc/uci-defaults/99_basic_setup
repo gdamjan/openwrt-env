@@ -2,6 +2,6 @@ uci -q batch << EOF
 set network.lan.ipaddr='192.168.17.1'
 commit network
 set system.@system[0].hostname='edgerouter-x'
-set system.poe_passthrough.value=1
+set system.poe_passthrough.value=0
 commit system
 EOF
